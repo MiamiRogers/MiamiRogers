@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hey all, I'm MiamiRogers ⌨️
 
-<!--
-**MiamiRogers/MiamiRogers** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Always tinkering. Security researcher.
 
-Here are some ideas to get you started:
+Good evening! I'm a creative coder who enjoys robotics. Working mostly in Lua. Native Polish, conversational Slovak. Exploring R. 🎨
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**About me:** Security researcher · Java.
+
+**Daily drivers:** `Python` · `Zig` · `Java` · `Rust & WebAssembly` · `Kotlin` · `Python & PyTorch` · `Python & Django`
+
+**Away from the keyboard:** Never far from piano. Usually outside when the weather cooperates.
+
+**Things I'm into:** Python and self-hosting
